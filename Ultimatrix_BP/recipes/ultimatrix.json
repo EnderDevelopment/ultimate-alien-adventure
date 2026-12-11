@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ultimatrix:ultimatrix_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "EIR",
+      "IRI",
+      "EIR"
+    ],
+    "key": {
+      "E": { "item": "minecraft:emerald" },
+      "I": { "item": "minecraft:iron_ingot" },
+      "R": { "item": "minecraft:redstone" }
+    },
+    "result": {
+      "item": "ultimatrix:ultimatrix",
+      "count": 1
+    }
+  }
+}

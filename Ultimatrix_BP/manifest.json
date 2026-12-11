@@ -1,0 +1,22 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ultimatrix - Ben 10 Ultimate Alien",
+    "description": "Wearable Ultimatrix that transforms you into 6 Ben 10 aliens, each with a normal and an ultimate form and unique abilities.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.0.0",
+      "entry": "scripts/main.js",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" }
+      ]
+    }
+  ]
+}

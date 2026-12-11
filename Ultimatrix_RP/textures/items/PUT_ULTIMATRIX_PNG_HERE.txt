@@ -1,0 +1,5 @@
+Place your Ultimatrix item texture here as a PNG file named exactly:
+
+ultimatrix.png
+
+Recommended size: 16x16 or 32x32 pixels (square), transparent background.

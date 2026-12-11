@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ultimatrix:ultimatrix",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Ultimatrix"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest"
+      },
+      "minecraft:cooldown": {
+        "category": "ultimatrix",
+        "duration": 3
+      },
+      "minecraft:foil": true,
+      "minecraft:icon": {
+        "textures": {
+          "default": "ultimatrix"
+        }
+      }
+    }
+  }
+}
